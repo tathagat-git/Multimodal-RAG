@@ -1,0 +1,17 @@
+{
+  "_comment": "Each item is one test question. 'expected_keyword' is a word/phrase that SHOULD appear in a relevant chunk's text or source filename. After you upload your own documents, replace these with real questions and keywords that match your content, so the metrics reflect your actual data.",
+  "queries": [
+    {
+      "question": "What is this document about?",
+      "expected_keyword": "introduction"
+    },
+    {
+      "question": "What are the main conclusions?",
+      "expected_keyword": "conclusion"
+    },
+    {
+      "question": "What methodology or approach was used?",
+      "expected_keyword": "method"
+    }
+  ]
+}

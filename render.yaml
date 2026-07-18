@@ -1,0 +1,19 @@
+# Render Blueprint - lets you deploy the backend with "New + Blueprint" on Render,
+# instead of clicking through the dashboard manually. See README.md "Deployment"
+# section for the manual steps, or the full deployment guide.
+services:
+  - type: web
+    name: multimodal-rag-backend
+    runtime: python
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENROUTER_MODEL
+        value: openai/gpt-4o-mini
+      - key: EMBEDDING_MODEL
+        value: BAAI/bge-small-en-v1.5
+      - key: CORS_ORIGINS
+        sync: false

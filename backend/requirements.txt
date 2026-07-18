@@ -1,0 +1,34 @@
+# --- Web framework ---
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+
+# --- Settings & env ---
+pydantic==2.9.2
+pydantic-settings==2.5.2
+python-dotenv==1.0.1
+
+# --- LangChain (orchestration, chunking, vector store) ---
+langchain==0.3.7
+langchain-community==0.3.5
+langchain-huggingface==0.1.2
+langchain-text-splitters==0.3.2
+langchain-core==0.3.15
+
+# --- Embeddings (BGE models run through sentence-transformers) ---
+sentence-transformers==3.2.1
+
+# --- Vector store ---
+faiss-cpu==1.9.0
+
+# --- Document loaders ---
+pypdf==5.0.1
+python-docx==1.1.2
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# --- LLM client (OpenRouter uses the OpenAI-compatible SDK) ---
+openai==1.52.0
+
+# --- Utility ---
+numpy==1.26.4
